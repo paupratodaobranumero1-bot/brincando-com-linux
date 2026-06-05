@@ -1,0 +1,15 @@
+daniel@daniel-desktop:~$ cd /usr/local/bin/
+daniel@daniel-desktop:/usr/local/bin$ ls
+apt  asciiquarium  gnome-help  highlight-mint  scrcpy  search  yelp
+daniel@daniel-desktop:/usr/local/bin$ rm -f asciiquarium
+rm: impossível remover 'asciiquarium': Permissão recusada
+daniel@daniel-desktop:/usr/local/bin$ chmod +x  asciiquarium
+chmod: a alterar as permissões de 'asciiquarium': Operação não permitida
+daniel@daniel-desktop:/usr/local/bin$ rm -f asciiquarium
+rm: impossível remover 'asciiquarium': Permissão recusada
+daniel@daniel-desktop:/usr/local/bin$ ^C
+daniel@daniel-desktop:/usr/local/bin$ sudo chmod +x asciiquarium
+daniel@daniel-desktop:/usr/local/bin$ sudo rm -f asciiquarium
+daniel@daniel-desktop:/usr/local/bin$ ls
+apt  gnome-help  highlight-mint  scrcpy  search  yelp
+daniel@daniel-desktop:/usr/local/bin$ 
